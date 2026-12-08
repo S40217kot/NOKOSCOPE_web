@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #fffefa;
+  --ink: #262d29;
+  --forest: #344f43;
+  --rust: #a2462b;
+  --muted: #66675d;
+  --line: #cecdc1;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Yu Gothic UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  line-height: 1.65;
+}
+body {margin:0}
+button,select {cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible {outline:2px solid var(--rust);outline-offset:4px}
+.masthead {border-top:5px solid var(--forest); border-bottom:1px solid var(--ink)}
+.mast-inner,.masthead nav,.workspace {width:min(1120px,calc(100% - 80px));margin:auto}
+.mast-inner {display:flex;align-items:center;gap:22px;padding:24px 0 18px}
+.brand {display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--forest)}
+.brand strong {font-weight:700;font-size:clamp(27px,3vw,40px);line-height:1;letter-spacing:-.07em}
+.brand svg {width:36px;height:36px;stroke-width:2.2;color:var(--rust)}
+.concept {border-left:1px solid var(--line);padding-left:18px;font-size:14px;line-height:1.22;color:var(--muted)}
+.account,.mode,.class-setting,.sample-foot,.record-button,.record-action,.card-head,.line-heading,.toast {display:flex;align-items:center}
+.account {margin-left:auto;gap:18px;font-size:14px}
+.class-setting {color:var(--forest);text-decoration:underline;text-underline-offset:4px}
+.mode {gap:5px;color:var(--rust)}
+.mode select {appearance:none}
+.masthead nav {display:flex;gap:clamp(18px,3.4vw,48px)}
+.masthead nav button {padding:9px 0 12px;border-bottom:3px solid transparent;font-size:15px;white-space:nowrap}
+.masthead nav button[aria-current="page"] {border-color:var(--rust);color:var(--rust);font-weight:700}
+.masthead nav button:hover,.text-link:hover {color:var(--rust)}
+.workspace main {padding:28px 0 52px}
+h1,h2,.form-panel h2,.ana-panel h2 {font-weight:650;letter-spacing:.025em}
+h1 {font-size:clamp(28px,3vw,40px);line-height:1.45}
+h2 {font-size:clamp(20px,1.8vw,25px)}
+.page-title {margin-bottom:18px}
+.today-sheet {display:grid;grid-template-columns:minmax(230px, .85fr) 2fr;background:#f4f0e4;border-block:1px solid #b5ac97}
+.calendar-leaf {align-self:stretch;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;border-right:1px dashed #b5ac97;padding:20px 26px 0;background:#eeeadc}
+.calendar-leaf time {display:block;color:var(--rust)}
+.calendar-leaf time span {display:block;font-size:14px;letter-spacing:.12em}
+.calendar-leaf time strong {display:block;font-weight:400;font-size:clamp(46px,5vw,76px);line-height:1.15;letter-spacing:-.055em;font-variant-numeric:lining-nums}
+.calendar-leaf time i {font-size:.68em;margin:0 3px;font-style:normal}
+.lunch-art {width:clamp(140px,17vw,216px);height:auto;align-self:flex-end;margin:-5px -7px 0 0;filter:sepia(.6) saturate(.72);mix-blend-mode:multiply}
+.today-menu {padding:22px clamp(20px,3vw,42px)}
+.line-heading,.card-head {justify-content:space-between;gap:10px}
+.text-link {color:var(--forest);text-decoration:underline;text-underline-offset:4px;font-size:14px;min-height:32px}
+.menu-lines {margin:12px 0 16px}
+.menu-lines>div,.totals dl>div {display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #d3cdbd;padding:4px 0}
+.menu-lines dt {min-width:54px;color:var(--muted);font-size:13px}
+.menu-lines dd {font-size:17px;font-weight:600;overflow-wrap:anywhere}
+.record-action {gap:15px;flex-wrap:wrap;font-size:14px}
+.record-button,.secondary {background:var(--forest);color:white;padding:9px 17px;gap:9px;border-radius:2px;font-size:14px}
+.record-button:hover,.secondary:hover {background:#203c30}
+.dashboard-grid {display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(24px,5vw,70px);margin:32px 0}
+.trend,.totals,.recent,.ana-panel {border-top:2px solid var(--forest);min-width:0;padding-top:12px}
+.line-heading select {border-bottom:1px solid var(--line);font-size:14px;padding:5px 2px}
+.chart-key,.totals small,.sample-foot,.muted,.empty-msg {color:var(--muted)}
+.chart-key {font-size:13px;margin:5px 0}
+.trend .analysis-plot {height:171px}
+.totals dl {margin-top:6px}
+.totals dl>div {justify-content:space-between;padding:4px 0}
+.totals dt {font-size:15px}
+.totals dd {font-size:32px;line-height:1.22;font-variant-numeric:tabular-nums}
+.totals small {font-size:13px;line-height:1.4;margin-left:5px}
+.card-head h2 {display:flex;align-items:center;gap:10px}
+.recent .card-head svg {display:none}
+.recent-row {display:grid;grid-template-columns:2fr 1fr 1fr 20px;text-align:left;width:100%;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.recent-row:hover {background:#f4f1e8}
+.recent-row span,.recent-row svg {color:var(--muted)}
+.empty-msg {margin:18px 0}
+.empty-msg .secondary {display:block;margin-top:12px}
+.sample-foot {gap:7px;font-size:13px;margin-top:17px}
+.toast {position:fixed;bottom:20px;right:16px;max-width:calc(100vw - 32px);background:var(--forest);color:white;padding:12px 16px;gap:8px;z-index:10}
+.form-workspace {max-width:none}
+.form-panel {background:transparent;border:0;border-top:2px solid var(--forest);border-radius:0;padding:18px 0 24px}
+.form-panel h2,.analysis-screen .ana-panel h2 {font-size:21px;color:var(--ink)}
+.form-workspace :is(.form-btn,.score-group button,input:not([type="checkbox"]):not([type="file"]),select),.ana-heading select {border-radius:2px}
+.form-workspace .form-btn.primary,.form-workspace .score-group [aria-pressed="true"] {background:var(--forest);border-color:var(--forest)}
+.form-field,.form-subtle,.ana-panel p {color:var(--muted)}
+.dish-tag,.ana-hint strong {border-radius:0}
+.analysis-screen .ana-panel {padding:16px 0 8px}
+.analysis-tools .analysis-switch {border-radius:0;background:transparent;border:0;border-bottom:1px solid var(--line);padding:0}
+.analysis-switch button {border-radius:0}
+.analysis-switch button[aria-pressed="true"] {box-shadow:inset 0 -2px var(--rust);color:var(--rust);background:none}
+.ana-track,.ana-track i {border-radius:0}
+.ana-track i {background:var(--forest)}
+@media(max-width:760px){
+  .mast-inner,.masthead nav,.workspace {width:calc(100% - 36px)}
+  .mast-inner {padding:17px 0 10px;gap:12px}
+  .concept {display:none}
+  .account {gap:10px}
+  .masthead nav {gap:18px;overflow-x:auto}
+  .masthead nav button {font-size:14px}
+  .workspace main {padding-top:18px}
+  .today-sheet {grid-template-columns:minmax(140px,.7fr) 1.8fr}
+  .calendar-leaf {padding:15px 12px 0}
+  .lunch-art {max-width:100%}
+  .dashboard-grid {gap:20px}
+}
+@media(max-width:580px){
+  .brand svg {width:23px;height:23px}
+  .brand {gap:5px}
+  .brand strong {font-size:24px}
+  .account {gap:7px;font-size:12px;flex-wrap:wrap;justify-content:flex-end}
+  .class-setting {max-width:80px;overflow:hidden;white-space:nowrap;display:block;text-overflow:ellipsis}
+  .masthead nav {gap:0;justify-content:space-between}
+  .masthead nav button {font-size:12px;padding:12px 3px 9px}
+  .today-sheet {grid-template-columns:1fr}
+  .calendar-leaf {flex-direction:row;align-items:center;padding:7px 16px;border:0;border-bottom:1px dashed #b5ac97}
+  .calendar-leaf time {display:grid;grid-template-columns:auto auto;align-items:baseline;column-gap:10px}
+  .calendar-leaf time span:first-child {grid-column:1/-1;font-size:12px}
+  .calendar-leaf time strong {font-size:43px}
+  .lunch-art {width:108px;margin:0}
+  .today-menu {padding:14px 16px 17px}
+  .menu-lines {margin:6px 0 12px}
+  .dashboard-grid {grid-template-columns:1fr;margin:23px 0;gap:24px}
+  .recent-row {font-size:13px;grid-template-columns:1.6fr .8fr 1fr 16px}
+}
+
+.account {flex-wrap:wrap;justify-content:flex-end}
