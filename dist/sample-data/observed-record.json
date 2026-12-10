@@ -1,0 +1,42 @@
+{
+  "observations": [
+    {
+      "date": "2026-12-10",
+      "studentCount": 32,
+      "attendanceCount": 30,
+      "dishes": [
+        {
+          "name": "野菜の華やかごはん",
+          "category": "主食",
+          "amountLevel": 1,
+          "photoFile": "yasai_hanayaka_gohan.jpg"
+        },
+        {
+          "name": "ポトフ",
+          "category": "汁物",
+          "amountLevel": 1,
+          "photoFile": "potofu.jpg"
+        },
+        {
+          "name": "トマトミートオムレツ",
+          "category": "主菜",
+          "amountLevel": 0,
+          "photoFile": "tomatomito_omuretsu.jpg"
+        },
+        {
+          "name": "ブロッコリーのサラダ",
+          "category": "副菜",
+          "amountLevel": 2,
+          "photoFile": "burokkori_sarada.jpg"
+        },
+        {
+          "name": "牛乳",
+          "category": "飲み物",
+          "amountLevel": 0,
+          "photoFile": "gyunyu.jpg"
+        }
+      ],
+      "purpose": "demo"
+    }
+  ]
+}
